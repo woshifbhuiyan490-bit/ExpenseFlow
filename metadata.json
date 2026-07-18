@@ -1,0 +1,6 @@
+{
+  "name": "ExpenseFlow",
+  "description": "Know Where Every Taka Goes. A modern, offline-first personal expense and income tracker.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
